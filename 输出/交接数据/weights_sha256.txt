@@ -1,0 +1,24 @@
+# 权重文件与 sha256（2026-11-28 实测）
+e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad  weights/GFPGANv1.4.pth
+6d1de9c2944f2ccddca5f5e010ea5ae64a39845a86311af6fdf30841b0a5a16d  weights/detection_Resnet50_Final.pth
+3d558d8d0e42c20224f13cf5a29c79eba2d59913419f945545d8cf7b72920de2  weights/parsing_parsenet.pth
+df5c06b8a0c12e422b2ed8947b8869faa4105387f199c477af038aa01f9a45cc  /root/.insightface/models/buffalo_l/1k3d68.onnx
+f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf  /root/.insightface/models/buffalo_l/2d106det.onnx
+5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91  /root/.insightface/models/buffalo_l/det_10g.onnx
+4fde69b1c810857b88c64a335084f1c3fe8f01246c9a191b48c7bb756d6652fb  /root/.insightface/models/buffalo_l/genderage.onnx
+4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43  /root/.insightface/models/buffalo_l/w600k_r50.onnx
+
+# GFPGAN 实验目录内的同一文件（运行实际读取处）
+e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad  repo/GFPGAN/experiments/pretrained_models/GFPGANv1.4.pth
+
+# 官方发布地址（2026-11-28 实测可达，HTTP 206 支持断点）
+GFPGANv1.4.pth               https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth
+detection_Resnet50_Final.pth https://github.com/xinntao/facexlib/releases/download/v0.1.0/detection_Resnet50_Final.pth
+parsing_parsenet.pth         https://github.com/xinntao/facexlib/releases/download/v0.2.2/parsing_parsenet.pth
+buffalo_l.zip                https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip
+# 放置位置（facexlib 三处都要放，否则会重复下载 81MB 模型）
+#   /root/oldphoto/gfpgan/weights/{detection_Resnet50_Final.pth,parsing_parsenet.pth}
+#   /root/oldphoto/repo/GFPGAN/weights/（同上）
+#   /root/oldphoto/venv/lib/python3.10/site-packages/facexlib/weights/（同上）
+#   GFPGANv1.4.pth 必须在 /root/oldphoto/repo/GFPGAN/experiments/pretrained_models/
+#   buffalo_l 解压到 /root/.insightface/models/buffalo_l/

@@ -1,0 +1,115 @@
+{
+  "id": "te_49832035837",
+  "source": "final/text_seal/te_49832035837",
+  "declared": "mask",
+  "declared_px": 16494,
+  "hard_mask_px": 16494,
+  "structural_change_px": 16487,
+  "structural_change_ratio": 0.0271,
+  "structural_outside_declared_px": 0,
+  "structural_dE00_max": 43.57,
+  "structural_dE00_p95": 25.49,
+  "pixels_over_threshold": 15774,
+  "global_photometric": {
+    "declared": "applied to every pixel as a constant layer",
+    "params": {
+      "id": "te_49832035837",
+      "wb_gain": [
+        1.01,
+        0.9913,
+        0.9953
+      ],
+      "gamma": 1.02,
+      "contrast": 1.03,
+      "sharpen": 0.2,
+      "sharpen_sigma": 1.0,
+      "absdiff_max": 25,
+      "note": "global-constant transform; reference = same transform on pre"
+    },
+    "dE00_p50": 2.01,
+    "dE00_p95": 2.48,
+    "dE00_max": 8.27
+  },
+  "dE00_threshold": 3.0,
+  "flagged_region_count": 6,
+  "flagged_regions": [
+    {
+      "kind": "dE>8",
+      "box": [
+        307,
+        0,
+        101,
+        9
+      ],
+      "px": 726,
+      "dE_max": 24.25
+    },
+    {
+      "kind": "dE>8",
+      "box": [
+        63,
+        61,
+        34,
+        36
+      ],
+      "px": 890,
+      "dE_max": 35.85
+    },
+    {
+      "kind": "dE>8",
+      "box": [
+        670,
+        394,
+        217,
+        177
+      ],
+      "px": 18787,
+      "dE_max": 43.57
+    },
+    {
+      "kind": "3<dE<=8",
+      "box": [
+        308,
+        0,
+        101,
+        10
+      ],
+      "px": 958,
+      "dE_max": 24.25
+    },
+    {
+      "kind": "3<dE<=8",
+      "box": [
+        63,
+        60,
+        34,
+        38
+      ],
+      "px": 1042,
+      "dE_max": 35.85
+    },
+    {
+      "kind": "3<dE<=8",
+      "box": [
+        669,
+        392,
+        219,
+        179
+      ],
+      "px": 17926,
+      "dE_max": 43.57
+    }
+  ],
+  "audit": {
+    "ok": true,
+    "outside_changed_px": 0,
+    "de00_outside_p95": 2.168,
+    "de00_inside_p95": 18.592,
+    "thresholds": {
+      "de00_outside_p95_max": 3.0,
+      "de00_blur_sigma": 2.0,
+      "outside_changed_px_max": 0
+    }
+  },
+  "change_map_saturation_dE00": 12.0
+}

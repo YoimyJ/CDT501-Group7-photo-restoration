@@ -1,0 +1,10 @@
+双跑一致性测试（同一张 c_050，连续两次独立进程，参数完全相同）
+- 02_mask_hard.png  : 完全一致（md5 相同）
+- 05_struct.png     : 不一致
+- 05b_face.png      : 不一致
+- 06_photometric.png: 不一致
+- 07_final.png      : 不一致
+- 两版 06_photometric 差值：max 11/255, mean 0.03, p99 1, 有差异像素 59236/1048576 = 5.65%
+结论：不是逐比特可复现。差异来源是步骤④用的深度修复模型在 cudnn 下的非确定性（卷积/插值算子顺序），
+不是掩码或审计逻辑（掩码 MD5 完全一致，审计两次都 outside=0）。整卡显存峰值 2150 MiB。
+如需逐比特复现：torch.backends.cudnn.deterministic=True + benchmark=False，代价约 +15% 慢。
